@@ -1,0 +1,1 @@
+import{Yn as e,fr as n,t}from"./index-cQupBftT.js";import{t as r}from"./VContainer-DFfCjh44.js";var i=t({},[[`render`,function(t,i){return n(),e(r)}]]);export{i as default};
